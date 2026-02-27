@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TEHTEAYAK!</title>
+
+    <!-- this is my icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- This is my font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- link CSS kamu -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <!-- Navbar start -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">TEHTEA<span>YAK!</span></a>
+
+      <div class="navbar-menu">
+        <a href="#Home">Home</a>
+        <a href="#About">Tentang kami</a>
+        <a href="#Produk">Produk</a>
+        <a href="#Kontak">Kontak</a>
+      </div>
+
+      <div class="navbar-icon">
+        <a href="#" id="search-button"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart"><i data-feather="shopping-cart"></i></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+
+      <!-- JS | Search Form Start -->
+      <div class="search-form">
+        <input type="search" id="search-box" placeholder="search here..." />
+        <label for="search-box"><i data-feather="search"></i></label>
+      </div>
+      <!-- JS| Search form End -->
+
+      <!-- JS| Shopping Cart Start -->
+      <div class="shopping-cart">
+        <div class="cart-item"></div>
+      </div>
+    </nav>
+    <!-- Navbar end -->
+    <!-- hero section start -->
+    <section class="hero" id="Home">
+      <main class="content">
+        <h1>Hilangkan Dahaga Bersama<span> Tehteayak!</span></h1>
+        <p>The freshness of ice refreshes your day.</p>
+        <a href="#" class="start">start</a>
+      </main>
+    </section>
+    <!-- hero section start -->
+
+    <!-- about section start -->
+    <section class="about" id="About">
+      <h2><span>Tentang</span> kami</h2>
+      <div class="row">
+        <div class="about-img">
+          <img
+            src="img/Tentang-Kami.jpg"
+            alt="Tentang kami"
+            style="border-radius: 10px"
+          />
+        </div>
+
+        <div class="content">
+          <h3>
+            Mengapa Memilih <span>Tehtea<span>yak! </span></span>?
+          </h3>
+          <p>
+            Kami selalu berusaha menyajikan minuman terbaik dengan rasa yang
+            benar-benar enak. Setiap hari, kami mengganti daun teh agar
+            kualitasnya selalu segar. Kami juga hanya menggunakan gula asli
+            tanpa pemanis buatan, supaya kamu bisa menikmati rasa yang lebih
+            murni dan alami.
+          </p>
+          <p>
+            Memilih teh ini berarti memilih kualitas yang terjaga. Dengan rasa
+            yang konsisten, kesegaran yang selalu diperbarui, serta penggunaan
+            bahan alami, teh ini memberikan pengalaman minum yang nikmat dan
+            dapat dipercaya setiap saat.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- about section end -->
+
+    <!-- produk section start -->
+    <section class="produk" id="Produk">
+      <h2><span>produk</span> kami</h2>
+      <h2 class="fnd">Ice Tea Menu</h2>
+      <div class="row">
+        <div class="produk-card">
+          <img src="img menu/Jasmine Tea.jpg" alt="Jasmine Tea" />
+          <h3 class="produk-card-title">- Jasmine Tea -</h3>
+          <p class="produk-card-price">IDR 3K</p>
+        </div>
+
+        <div class="produk-card">
+          <img src="img menu/Apple Tea.jpg" alt="Apple Tea" />
+          <h3 class="produk-card-title">- Apple Tea -</h3>
+          <p class="produk-card-price">IDR 5K</p>
+        </div>
+
+        <div class="produk-card">
+          <img src="img menu/Green Tea.jpg" alt="Green Tea" />
+          <h3 class="produk-card-title">- Green Tea -</h3>
+          <p class="produk-card-price">IDR 5K</p>
+        </div>
+
+        <div class="produk-card">
+          <img src="img menu/Lecy Tea.jpg" alt="Lecy Tea" />
+          <h3 class="produk-card-title">- Lecy Tea -</h3>
+          <p class="produk-card-price">IDR 5K</p>
+        </div>
+
+        <div class="produk-card">
+          <img src="img menu/Lime tea.jpg" alt="Lime Tea" />
+          <h3 class="produk-card-title">- Lime Tea -</h3>
+          <p class="produk-card-price">IDR 5K</p>
+        </div>
+
+        <div class="produk-card">
+          <img src="img menu/Mango Tea.jpg" alt="Mango Tea" />
+          <h3 class="produk-card-title">- Mango Tea -</h3>
+          <p class="produk-card-price">IDR 5K</p>
+        </div>
+
+        <div class="produk-card">
+          <img src="img menu/Peach Tea.jpg" alt="Peach Tea" />
+          <h3 class="produk-card-title">- Peach Tea -</h3>
+          <p class="produk-card-price">IDR 5K</p>
+        </div>
+
+        <div class="produk-card">
+          <img src="img menu/Strawberry Tea.jpg" alt="Starwberry Tea" />
+          <h3 class="produk-card-title">- Strawberry Tea -</h3>
+          <p class="produk-card-price">IDR 5K</p>
+        </div>
+
+        <div class="produk-card">
+          <img src="img menu/Thai Tea.jpg" alt="Thai Tea" />
+          <h3 class="produk-card-title">- Thai Tea -</h3>
+          <p class="produk-card-price">IDR 5K</p>
+        </div>
+
+        <div class="produk-card">
+          <img src="img menu/Cappucino.jpg" alt="Cappucino" />
+          <h3 class="produk-card-title">- Cappucino -</h3>
+          <p class="produk-card-price">IDR 8K</p>
+        </div>
+
+        <div class="produk-card">
+          <img src="img menu/Chocolate.jpg" alt="Chocolate Tea" />
+          <h3 class="produk-card-title">- Chocolate Tea -</h3>
+          <p class="produk-card-price">IDR 8K</p>
+        </div>
+      </div>
+    </section>
+    <!-- produk section end -->
+
+    <!-- footer start -->
+    <footer class="contact" id="Kontak">
+      <div class="maps">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3961.779554696992!2d110.79763917316038!3d-6.79665429320064!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e70c3c890f27d8b%3A0x3dfd83f66642da66!2sLapangan%20Kedungdowo!5e0!3m2!1sid!2sid!4v1765338970407!5m2!1sid!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+        >
+        </iframe>
+      </div>
+      <div class="row">
+        <div class="sosial">
+          <a href="#"><i data-feather="instagram"></i></a>
+          <a href="#"><i data-feather="twitter"></i></a>
+          <a href="#"><i data-feather="facebook"></i></a>
+        </div>
+
+        <div class="links">
+          <a href="#Home">Home</a>
+          <a href="#Tentang Kami">Tentang Kami</a>
+          <a href="#Produk">Produk</a>
+          <a href="#Kontak">Kontak</a>
+        </div>
+
+        <div class="credit">
+          <p>
+            Created By <a href="https://www.instagram.com/">jihan_kaz</a>
+            | SMK Luqman Al Hakim Kudus &copy; 2025
+          </p>
+        </div>
+      </div>
+    </footer>
+    <!-- footer end -->
+
+    <!-- feather icon script -->
+    <script>
+      feather.replace();
+    </script>
+    <!-- cara menghubungkan html dengan js -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
